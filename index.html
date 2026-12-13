@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de una desarrolladora junior. Proyectos académicos y tecnologías.">
-  <title>Portfolio | Desarrolladora Junior</title>
+  <meta name="description" content="Portfolio de María Luz Lauria, estudiante de programación y desarrolladora junior.">
+  <title>María Luz Lauria | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
@@ -12,108 +12,116 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#inicio">portfolio<span>.</span></a>
+    <a class="brand" href="#inicio">ML<span>.</span></a>
     <nav aria-label="Navegación principal">
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#tecnologias">Tecnologías</a>
       <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Formación</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
   </header>
 
   <main>
     <section class="hero section" id="inicio">
       <p class="eyebrow">PORTFOLIO · DESARROLLO DE SOFTWARE</p>
-      <h1>Hola, soy <em>Tu nombre</em>.<br>Desarrolladora en formación.</h1>
-      <p class="hero-copy">Estudiante de la Tecnicatura Universitaria en Programación. Me interesa crear soluciones prácticas, aprender nuevas tecnologías y transformar ideas en proyectos.</p>
+      <h1>Hola, soy <span>María Luz Lauria.</span></h1>
+      <p class="hero-subtitle">Estudiante de programación con interés en crear soluciones digitales y seguir creciendo en el desarrollo de software.</p>
       <div class="hero-actions">
-        <a class="button button-dark" href="#proyectos">Ver mis proyectos <span>↗</span></a>
-        <a class="text-link" href="#contacto">Contactarme</a>
+        <a class="button button-dark" href="#proyectos">Ver proyectos</a>
+        <a class="text-link" href="#contacto">Contactarme <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="hero-note"><span class="dot"></span> Abierta a oportunidades junior y primeras experiencias en tecnología</div>
+      <div class="hero-note">
+        <span class="note-line"></span>
+        <span>Aprendiendo, creando y construyendo mi camino en tecnología.</span>
+      </div>
     </section>
 
     <section class="section about" id="sobre-mi">
       <div class="section-heading">
         <p class="eyebrow">01 / SOBRE MÍ</p>
-        <h2>Aprender. Crear.<br><em>Seguir creciendo.</em></h2>
+        <h2>Un poco sobre mí</h2>
       </div>
-      <div class="about-text">
-        <p>Soy estudiante de la Tecnicatura Universitaria en Programación de la UTN. Completé y promocioné las materias del primer año.</p>
-        <p>Durante mi formación trabajé con distintos lenguajes y herramientas, desarrollando proyectos académicos que me permitieron practicar programación, bases de datos y desarrollo web.</p>
-        <p>Actualmente busco mi primera oportunidad laboral en el área de tecnología para seguir aprendiendo y aportar compromiso, curiosidad y ganas de resolver problemas.</p>
+      <div class="about-copy">
+        <p>Soy estudiante de la Tecnicatura Universitaria en Programación de la Universidad Tecnológica Nacional (UTN), Facultad Regional Concordia. Tengo el primer año aprobado y promocionado.</p>
+        <p>Durante mi formación trabajé en proyectos académicos utilizando distintos lenguajes y herramientas. Me interesa continuar aprendiendo, fortalecer mis habilidades y sumar experiencia en el desarrollo de software.</p>
+        <p class="muted">Actualmente estoy abierta a oportunidades junior, prácticas y proyectos que me permitan seguir desarrollándome profesionalmente.</p>
       </div>
     </section>
 
     <section class="section skills" id="tecnologias">
       <div class="section-heading">
-        <p class="eyebrow">02 / TECNOLOGÍAS</p>
-        <h2>Herramientas con las<br>que <em>trabajé.</em></h2>
+        <p class="eyebrow">02 / HERRAMIENTAS</p>
+        <h2>Tecnologías</h2>
+        <p class="section-intro">Herramientas y lenguajes con los que estudié y desarrollé proyectos.</p>
       </div>
       <div class="skill-list">
-        <span>Python</span><span>SQL / MySQL</span><span>C++</span>
-        <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        <span>Java (básico)</span><span>SQLite</span><span>PHP</span>
+        <span>Python</span><span>SQL</span><span>MySQL</span><span>SQLite</span>
+        <span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>PHP</span><span>Java <small>· básico</small></span><span>Tkinter</span>
       </div>
-      <p class="small-note">Tecnologías utilizadas en trabajos y prácticas académicas. El nivel y la experiencia se describen en cada proyecto.</p>
     </section>
 
     <section class="section projects" id="proyectos">
-      <div class="section-heading project-title">
-        <div><p class="eyebrow">03 / PROYECTOS</p><h2>Trabajos y <em>prácticas.</em></h2></div>
-        <p class="section-intro">Una selección de proyectos desarrollados durante mi formación. Voy a ir agregando capturas, repositorios y detalles técnicos.</p>
+      <div class="section-heading">
+        <p class="eyebrow">03 / TRABAJO</p>
+        <h2>Proyectos</h2>
+        <p class="section-intro">Una selección de proyectos realizados durante mi formación.</p>
       </div>
       <div class="project-grid">
         <article class="project-card">
-          <div class="project-visual visual-one"><span>01</span><div class="mock-window"><i></i><i></i><i></i><b>Inventario</b><div class="mock-lines"></div></div></div>
-          <div class="project-meta"><span>PYTHON · SQLITE · TKINTER</span><span>01</span></div>
-          <h3>Distribuidora del Litoral</h3>
-          <p>Aplicación de escritorio para gestionar un inventario, con módulos de productos, categorías y proveedores.</p>
-          <span class="project-status">Proyecto académico · En preparación</span>
+          <div class="project-number">01</div>
+          <p class="project-type">APLICACIÓN DE ESCRITORIO</p>
+          <h3>Sistema de inventario</h3>
+          <p>Aplicación de gestión de inventario para una distribuidora, con secciones para administrar productos, categorías y proveedores.</p>
+          <div class="tags"><span>Python</span><span>SQLite</span><span>Tkinter</span></div>
         </article>
         <article class="project-card">
-          <div class="project-visual visual-two"><span>02</span><div class="race-track"><b>GRAN CARRERA</b><div class="lane">🏎️ ─────────</div><div class="lane">🏁 ─────────</div></div></div>
-          <div class="project-meta"><span>C++ · JAVASCRIPT · HTML</span><span>02</span></div>
+          <div class="project-number">02</div>
+          <p class="project-type">JUEGO MULTIJUGADOR</p>
           <h3>Gran Carrera</h3>
-          <p>Juego de carreras con movimiento mediante teclado y una propuesta multijugador en red local.</p>
-          <span class="project-status">Proyecto académico · En preparación</span>
+          <p>Proyecto de carrera de autos para jugar en red local. Incluye un servidor TCP en C++ y una interfaz web desarrollada con HTML y JavaScript.</p>
+          <div class="tags"><span>C++</span><span>TCP</span><span>HTML</span><span>JavaScript</span></div>
         </article>
         <article class="project-card">
-          <div class="project-visual visual-three"><span>03</span><div class="hotel-card"><small>MAKTUB RESORT & SPA</small><b>Gestión hotelera</b><div class="hotel-lines"></div></div></div>
-          <div class="project-meta"><span>PHP · MYSQL · HTML · CSS</span><span>03</span></div>
+          <div class="project-number">03</div>
+          <p class="project-type">SISTEMA WEB</p>
           <h3>Maktub Resort &amp; Spa</h3>
-          <p>Proyecto web de gestión hotelera con base de datos y operaciones de administración.</p>
-          <span class="project-status">Proyecto académico · En preparación</span>
+          <p>Sistema web para la gestión de un hotel, con operaciones CRUD y conexión a una base de datos para administrar información de habitaciones.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
         </article>
       </div>
+      <p class="project-disclaimer">Los proyectos se presentan como trabajos académicos. Próximamente agregaré capturas y enlaces a sus repositorios.</p>
     </section>
 
-    <section class="section education">
+    <section class="section education" id="formacion">
       <div class="section-heading">
         <p class="eyebrow">04 / FORMACIÓN</p>
-        <h2>Mi recorrido <em>académico.</em></h2>
+        <h2>Formación académica</h2>
       </div>
       <div class="education-item">
-        <div><h3>Tecnicatura Universitaria en Programación</h3><p>Universidad Tecnológica Nacional (UTN) · Concordia</p></div>
-        <span>En curso</span>
+        <div>
+          <h3>Tecnicatura Universitaria en Programación</h3>
+          <p>Universidad Tecnológica Nacional · Facultad Regional Concordia</p>
+        </div>
+        <span class="education-status">En curso</span>
       </div>
-      <p class="small-note">Primer año aprobado y promocionado.</p>
+      <p class="muted">Primer año aprobado y promocionado.</p>
     </section>
 
     <section class="section contact" id="contacto">
       <p class="eyebrow">05 / CONTACTO</p>
-      <h2>¿Hablamos de <em>tecnología?</em></h2>
-      <p>Estoy buscando mi primera oportunidad en el área de programación. Podés escribirme o visitar mis perfiles.</p>
-      <div class="contact-links">
-        <a href="mailto:TU_EMAIL">TU_EMAIL <span>↗</span></a>
-        <a href="https://github.com/TU_USUARIO" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-        <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-      </div>
+      <h2>¿Hablamos?</h2>
+      <p>Estoy interesada en oportunidades para comenzar mi camino profesional en tecnología.</p>
+      <a class="email-link" href="mailto:mlauria320@gmail.com">mlauria320@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="social-link"><a href="https://github.com/mlauria320-collab" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </section>
   </main>
 
-  <footer><span>© <span id="year"></span> · Portfolio</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <footer>
+    <span>© <span id="year"></span> María Luz Lauria</span>
+    <span>Hecho con dedicación.</span>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

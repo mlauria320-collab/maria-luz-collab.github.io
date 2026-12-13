@@ -1,23 +1,22 @@
-# Portfolio de desarrolladora junior
+PORTFOLIO DE MARÍA LUZ LAURIA
 
-## Cómo verlo en tu Mac
-1. Descomprimí `portfolio_desarrolladora.zip`.
-2. Abrí la carpeta `portfolio_desarrolladora`.
-3. Hacé doble clic en `index.html`. Se abre en el navegador.
+Archivos:
+- index.html: contenido del sitio.
+- style.css: diseño y estilos.
+- script.js: pequeño comportamiento de la página.
 
-## Qué tenés que personalizar
-Abrí los archivos con Visual Studio Code o un editor de texto.
+PARA ACTUALIZAR GITHUB PAGES
+1. Descomprimí este archivo ZIP.
+2. Entrá a tu repositorio de GitHub.
+3. Elegí "Agregar archivo" > "Cargar archivos".
+4. Arrastrá los cuatro archivos de esta carpeta (no la carpeta completa).
+5. Confirmá con "Confirmar cambios" (Commit changes).
 
-En `index.html`:
-- Reemplazá `Tu nombre`.
-- Reemplazá `TU_EMAIL` por tu correo.
-- Cuando creemos tus cuentas, reemplazá `TU_USUARIO` de GitHub y `TU_PERFIL` de LinkedIn.
-- Revisá las descripciones de los proyectos para que reflejen exactamente lo que hiciste.
+El sitio se publica automáticamente después de unos minutos.
 
-## Importante
-Los proyectos están cargados como borradores descriptivos. Todavía falta agregar capturas reales, enlaces a repositorios y verificar los detalles técnicos de cada trabajo. No publiques enlaces de ejemplo como si fueran tus perfiles.
+DATOS INCLUIDOS
+- Nombre: María Luz Lauria
+- Correo: mlauria320@gmail.com
+- GitHub: https://github.com/mlauria320-collab
 
-## Archivos
-- `index.html`: estructura y contenido.
-- `style.css`: estilos y diseño adaptable a celular.
-- `script.js`: menú móvil y año automático.
+Antes de usar el portfolio para postularte, revisá que las descripciones de los proyectos reflejen exactamente lo que hiciste. Se pueden agregar capturas y enlaces a los repositorios más adelante.
