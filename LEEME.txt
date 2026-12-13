@@ -1,0 +1,23 @@
+# Portfolio de desarrolladora junior
+
+## Cómo verlo en tu Mac
+1. Descomprimí `portfolio_desarrolladora.zip`.
+2. Abrí la carpeta `portfolio_desarrolladora`.
+3. Hacé doble clic en `index.html`. Se abre en el navegador.
+
+## Qué tenés que personalizar
+Abrí los archivos con Visual Studio Code o un editor de texto.
+
+En `index.html`:
+- Reemplazá `Tu nombre`.
+- Reemplazá `TU_EMAIL` por tu correo.
+- Cuando creemos tus cuentas, reemplazá `TU_USUARIO` de GitHub y `TU_PERFIL` de LinkedIn.
+- Revisá las descripciones de los proyectos para que reflejen exactamente lo que hiciste.
+
+## Importante
+Los proyectos están cargados como borradores descriptivos. Todavía falta agregar capturas reales, enlaces a repositorios y verificar los detalles técnicos de cada trabajo. No publiques enlaces de ejemplo como si fueran tus perfiles.
+
+## Archivos
+- `index.html`: estructura y contenido.
+- `style.css`: estilos y diseño adaptable a celular.
+- `script.js`: menú móvil y año automático.
