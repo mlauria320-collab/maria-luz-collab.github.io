@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maktub Resort & Spa Termal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Mi CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Barra de cuotas -->
+    <div class="barra-fija">
+        💳 ¡HASTA 12 CUOTAS SIN INTERÉS!
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Maktub
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Habitaciones -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+
+                            HABITACIONES
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    COLONIAL
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    MEDITERRÁNEO
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    SUITE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    AMERICANO
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- Tarifas -->
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#">
+                            TARIFAS
+                        </a>
+
+                    </li>
+
+                    <!-- Galería -->
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#">
+                            GALERÍA
+                        </a>
+
+                    </li>
+
+                    <!-- All Inclusive -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+
+                            ALL INCLUSIVE
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    SERVICIOS
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    ESPACIOS PARA TODOS
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    SPA TERMAL
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    RECREACIÓN
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- Contacto -->
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#contacto">
+                            CONTACTO
+                        </a>
+
+                    </li>
+
+                    <!-- Reservar -->
+                    <li class="nav-item">
+
+                        <a class="nav-link reservar-nav" href="#">
+
+                            RESERVAR
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Carrusel -->
+    <div id="carouselPrincipal" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+
+                <img src="IMAGENES/FAMILIA-PILETA.jpg" class="d-block w-100" alt="Familia disfrutando de la piscina">
+
+                <div class="carousel-caption">
+
+                    <h3 data-aos="fade-up">
+                        LA VIDA EN MODO MAKTUB
+                    </h3>
+
+                    <p data-aos="fade-up" data-aos-delay="200">
+
+                        Otro clima. Gente increíble.
+                        Y entre ellos, yo.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="IMAGENES/comida.jpg" class="d-block w-100" alt="Gastronomía del resort">
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="IMAGENES/habitacion.jpg" class="d-block w-100" alt="Habitación del resort">
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="IMAGENES/actividadairelibre.jpg" class="d-block w-100" alt="Actividad al aire libre">
+
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+            <span class="visually-hidden">
+                Anterior
+            </span>
+
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+            <span class="visually-hidden">
+                Siguiente
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- All Inclusive -->
+    <section class="all-inclusive">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- FOTOS -->
+                <div class="col-md-7">
+                    <div class="mosaico">
+                        <div class="foto">
+                            <img src="IMAGENES/im-1.jpg" alt="">
+                        </div>
+
+                        <div class="foto">
+                            <img src="IMAGENES/im-2.jpg" alt="">
+                        </div>
+
+                        <div class="foto">
+                            <img src="IMAGENES/im-3.jpg" alt="">
+                        </div>
+
+                        <div class="foto">
+                            <img src="IMAGENES/im-4.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Texto -->
+                <div class="col-md-5">
+                    <div class="contenido-all">
+                        <span class="etiqueta">UNA EXPERIENCIA DIFERENTE</span>
+
+                        <h1>ALL<br>INCLUSIVE</h1>
+
+                        <div class="linea"></div>
+
+                        <h3>Tu lugar para desconectar.</h3>
+
+                        <p>
+                            Desde el año 2002, Maktub te invita
+                            a disfrutar de una experiencia diferente.
+                        </p>
+
+                        <p>
+                            Gastronomía, naturaleza, relax y momentos
+                            para compartir.
+                        </p>
+
+                        <a href="#" class="boton">CONOCÉ MÁS</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Experiencias -->
+    <section class="experiencias">
+
+        <!-- Termas -->
+        <div class="experiencia">
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6" data-aos="fade-right">
+
+                        <div class="texto-experiencia">
+
+                            <span class="etiqueta">BIENESTAR</span>
+
+                            <h2>Cálidas aguas<br>termales</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Encontrá el equilibrio perfecto entre
+                                descanso y bienestar en nuestras aguas
+                                termales.
+                            </p>
+
+                            <p>
+                                Piscinas, jacuzzies y espacios pensados
+                                para relajarte y disfrutar de cada momento.
+                            </p>
+
+                            <a href="#" class="link-experiencia">
+                                DESCUBRIR MÁS
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-left">
+
+                        <div class="imagen-experiencia">
+                            <img src="IMAGENES/piscina.jpg" alt="Piscina de aguas termales">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- Gastronomía -->
+        <div class="experiencia experiencia-invertida">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+
+                        <div class="texto-experiencia">
+
+                            <span class="etiqueta">GASTRONOMÍA</span>
+
+                            <h2>Sabores para<br>disfrutar</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Nuestra propuesta gastronómica acompaña
+                                cada momento de tu estadía.
+                            </p>
+
+                            <p>
+                                Disfrutá una selección de sabores,
+                                postres y propuestas pensadas para toda
+                                la familia.
+                            </p>
+
+                            <a href="#" class="link-experiencia">
+                                DESCUBRIR MÁS
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+
+                        <div class="imagen-experiencia">
+                            <img src="IMAGENES/postres.jpg" alt="Gastronomía del resort">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Recreación -->
+        <div class="experiencia">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6" data-aos="fade-right">
+
+                        <div class="texto-experiencia">
+
+                            <span class="etiqueta">EXPERIENCIAS</span>
+
+                            <h2>Momentos para<br>recordar</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Actividades, naturaleza y espacios para
+                                disfrutar tanto de la tranquilidad como
+                                de nuevas experiencias.
+                            </p>
+
+                            <p>
+                                Encontrá tu manera de disfrutar
+                            </p>
+
+                            <a href="#" class="link-experiencia">
+                                DESCUBRIR MÁS
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-left">
+
+                        <div class="imagen-experiencia">
+                            <img src="IMAGENES/yoga.jpg" alt="Actividad de recreación">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Ubicación -->
+    <section class="ubicacion">
+
+        <div class="container">
+
+            <div class="titulo-ubicacion" data-aos="fade-up">
+
+                <span class="etiqueta">ENCONTRANOS</span>
+
+                <h2>¿Dónde estamos?</h2>
+
+                <p>
+                    Rodeados de naturaleza y tranquilidad,
+                    en Entre Ríos, Argentina.
+                </p>
+
+            </div>
+
+            <div class="mapa" data-aos="fade-up">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109001.28529078138!2d-58.12402348690613!3d-31.37856175904821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95ade8093e560701%3A0x5d1d34b223a6f091!2sConcordia%2C%20Entre%20R%C3%ADos!5e0!3m2!1ses-419!2sar!4v1791462291463!5m2!1ses-419!2sar"
+                    width="100%" height="430" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contacto">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <!-- Marca -->
+                <div class="col-lg-5" data-aos="fade-up">
+
+                    <div class="footer-marca">
+
+                        <h3>Maktub</h3>
+
+                        <span>RESORT & SPA TERMAL</span>
+
+                        <p>
+                            Un lugar para descansar, disfrutar
+                            y crear momentos inolvidables.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contacto -->
+                <div class="col-lg-3" data-aos="fade-up" data-aos-delay="100">
+
+                    <h4>CONTACTO</h4>
+
+                    <a href="#" class="contacto-footer">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>0800-333-8736</span>
+                    </a>
+
+                    <a href="#" class="contacto-footer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>+54 345 1234567</span>
+                    </a>
+
+                    <a href="#" class="contacto-footer">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@maktubresort.com</span>
+                    </a>
+
+                    <a href="#" class="contacto-footer">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Entre Ríos, Argentina</span>
+                    </a>
+
+                </div>
+
+
+                <!-- Redes -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+
+                    <h4>SEGUINOS</h4>
+
+                    <p class="texto-redes">
+                        Descubrí nuestras experiencias
+                        y novedades.
+                    </p>
+
+                    <div class="redes">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+    </script>
+
+    <script>
+
+        AOS.init({
+            duration: 900,
+            once: true
+        });
+
+    </script>
+
+</body>
+
+</html>
