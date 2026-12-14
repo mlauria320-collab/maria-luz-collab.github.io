@@ -30,7 +30,7 @@ a {
 }
 
 .site-header {
-  width: min(1100px, calc(100% - 48px));
+  width: min(1200px, calc(100% - 48px));
   margin: auto;
   min-height: 82px;
   display: flex;
@@ -69,7 +69,7 @@ nav a:hover,
 }
 
 .section {
-  width: min(960px, calc(100% - 48px));
+  width: min(1200px, calc(100% - 48px));
   margin: auto;
   padding: 100px 0;
 }
@@ -211,21 +211,23 @@ h1 span {
   border-top: 1px solid var(--line);
 }
 
-/* Proyectos en tarjetas de ancho completo */
+/* PROYECTOS */
+
 .project-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 30px;
+  gap: 40px;
   margin-top: 40px;
 }
 
 .project-card {
   background: var(--white);
   border: 1px solid var(--line);
-  padding: 32px;
+  padding: 35px;
   min-height: 0;
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
 .project-number {
@@ -253,7 +255,7 @@ h1 span {
   color: #6c675f;
   font-size: .95rem;
   margin-top: 0;
-  max-width: 750px;
+  max-width: 850px;
 }
 
 .tags {
@@ -269,13 +271,13 @@ h1 span {
   font-size: .7rem;
 }
 
+/* GALERÍA DE IMÁGENES */
 
-/* Galería de capturas */
 .project-gallery {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 30px;
-  margin-top: 28px;
+  gap: 35px;
+  margin-top: 30px;
   width: 100%;
 }
 
@@ -284,25 +286,25 @@ h1 span {
   width: 100%;
   max-width: 100%;
   height: auto;
+  min-height: 300px;
   object-fit: contain;
   object-position: center;
-  background: #f7f4ee;
+  background: #fffefa;
   border-radius: 10px;
   border: 1px solid #e8dfd4;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
 
-
-/* Gran Carrera tiene una sola captura */
-.project-card:nth-child(2) .project-gallery {
-  grid-template-columns: 1fr;
-}
+/* GRAN CARRERA */
 
 .project-card:nth-child(2) .project-gallery img {
-  height: 520px;
+  min-height: 0;
+  max-height: 750px;
+  object-fit: contain;
 }
 
-/* Formación */
+/* FORMACIÓN */
+
 .education-item {
   display: flex;
   justify-content: space-between;
@@ -328,7 +330,8 @@ h1 span {
   white-space: nowrap;
 }
 
-/* Contacto */
+/* CONTACTO */
+
 .contact {
   border-top: 1px solid var(--line);
   padding-bottom: 110px;
@@ -363,17 +366,19 @@ h1 span {
 
 footer {
   border-top: 1px solid var(--line);
-  padding: 24px max(24px, calc((100% - 960px) / 2));
+  padding: 24px max(24px, calc((100% - 1200px) / 2));
   display: flex;
   justify-content: space-between;
   color: var(--muted);
   font-size: .75rem;
 }
 
-/* Adaptación para celulares */
+/* CELULARES */
+
 @media (max-width: 760px) {
+
   .site-header {
-    width: min(100% - 32px, 960px);
+    width: calc(100% - 32px);
     padding: 18px 0;
     align-items: flex-start;
     gap: 15px;
@@ -410,22 +415,19 @@ footer {
   }
 
   .project-card {
-    padding: 22px;
+    padding: 20px;
   }
 
   .project-gallery {
     grid-template-columns: 1fr;
+    gap: 22px;
   }
 
   .project-gallery img {
+    width: 100%;
+    min-height: 0;
     height: auto;
-    min-height: 180px;
-    max-height: 400px;
-  }
-
-  .project-card:nth-child(2) .project-gallery img {
-    height: auto;
-    max-height: 400px;
+    max-height: none;
   }
 
   footer {
