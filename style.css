@@ -436,3 +436,17 @@ footer {
     flex-wrap: wrap;
   }
 }
+.project-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--ink);
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.project-link:hover {
+  color: var(--accent);
+}
