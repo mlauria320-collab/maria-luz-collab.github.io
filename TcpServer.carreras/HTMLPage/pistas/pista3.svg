@@ -1,0 +1,104 @@
+
+<svg 
+
+    class="race-track"
+    viewBox="0 0 870 580"
+     xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="none">
+
+    <!-- TERRENO -->
+    <rect width="870" height="580" fill="#A9C943"/>
+
+    <!-- DECORACIÓN DEL TERRENO -->
+    <g fill="#91B536" opacity="0.7">
+        <circle cx="65" cy="55" r="23"/>
+        <circle cx="300" cy="210" r="20"/>
+        <circle cx="375" cy="250" r="24"/>
+        <circle cx="690" cy="210" r="25"/>
+        <circle cx="740" cy="330" r="20"/>
+        <circle cx="550" cy="520" r="23"/>
+        <circle cx="300" cy="510" r="22"/>
+        <circle cx="95" cy="430" r="25"/>
+        <circle cx="820" cy="65" r="20"/>
+    </g>
+
+    <!-- RECORRIDO DEL CIRCUITO -->
+    <defs>
+        <path id="track-path" d="
+            M 155 105
+
+            L 555 105
+
+            C 620 105 650 125 680 175
+            L 770 325
+
+            C 800 375 790 420 755 445
+            C 720 470 680 445 640 445
+
+            L 565 445
+
+            C 525 445 505 465 490 495
+            C 475 525 440 530 415 505
+
+            C 390 480 395 450 415 425
+            C 435 400 425 375 395 365
+
+            L 330 345
+
+            C 295 335 275 350 275 380
+            C 275 405 295 425 275 450
+
+            C 255 475 210 465 180 440
+            C 145 410 135 370 155 330
+
+            L 190 260
+
+            C 210 220 195 185 165 165
+
+            C 135 145 115 125 155 105
+            Z
+        "/>
+    </defs>
+
+    <!-- BORDE EXTERIOR -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#F5F5F5"
+         stroke-width="110"
+         stroke-linecap="round"
+         stroke-linejoin="round"/>
+
+    <!-- ASFALTO -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#60646B"
+         stroke-width="100"
+         stroke-linecap="round"
+         stroke-linejoin="round"/>
+
+    <!-- LÍNEA CENTRAL -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#F5F5F5"
+         stroke-width="3"
+         stroke-dasharray="14 12"
+         stroke-linecap="round"/>
+
+    <!-- BANDERA A CUADROS -->
+    <defs>
+        <pattern id="meta"
+                 width="12"
+                 height="12"
+                 patternUnits="userSpaceOnUse">
+                <rect width="12" height="12" fill="#FFFFFF"/>
+                <rect width="6" height="6" fill="#222325"/>
+                <rect x="6" y="6" width="6" height="6" fill="#222325"/>
+        </pattern>
+    </defs>
+
+    <!-- PARTIDA Y META: RECTA SUPERIOR -->
+    <rect x="413" y="55"
+          width="12" height="100"
+          fill="url(#meta)"/>
+
+</svg>

@@ -1,0 +1,363 @@
+<!--clang++ -std=c++17 -Wall -Wextra main.cpp CTcpServer.cpp conio2.cpp -o servidor-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grand Prix - Juego de carreras</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="game-container">
+
+    <!-- =====================================
+         PANTALLA PRINCIPAL
+    ====================================== -->
+
+    <section class="home-screen" id="home-screen">
+
+        <header class="home-header">
+            <span class="eyebrow">CLASSIC MOTORSPORT · 2026</span>
+            <h1>GRAND PRIX</h1>
+            <p>CHOOSE YOUR RACE</p>
+        </header>
+
+        <div class="home-panel">
+
+            <!-- NOMBRE DEL JUGADOR -->
+
+            <section class="selection-section">
+
+                <h2>PLAYER NAME</h2>
+
+                <div class="driver-name-box">
+                    <input
+                        type="text"
+                        id="player-name-input"
+                        placeholder="Ingresá tu nombre..."
+                        maxlength="16"
+                    >
+                </div>
+
+            </section>
+
+
+            <!-- SELECCIÓN DE JUGADORES -->
+
+            <section class="selection-section">
+
+                <h2>SELECT PLAYERS</h2>
+
+                <div class="player-options">
+
+                    <button type="button" class="player-option active" data-players="2">
+                        <strong>2</strong>
+                        <span>PLAYERS</span>
+                    </button>
+
+                    <button type="button" class="player-option" data-players="3">
+                        <strong>3</strong>
+                        <span>PLAYERS</span>
+                    </button>
+
+                    <button type="button" class="player-option" data-players="4">
+                        <strong>4</strong>
+                        <span>PLAYERS</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- SELECCIÓN DE PISTAS -->
+
+            <section class="selection-section">
+
+                <h2>SELECT YOUR CIRCUIT</h2>
+
+                <div class="track-options">
+
+                    <!-- PISTA 1 -->
+
+                    <article class="track-card selected" data-track="1">
+
+                        <div class="track-preview">
+                            <img src="./pistas/pista1.svg" alt="Circuito 1">
+                        </div>
+
+                        <h3>Hyper-Straight Arena</h3>
+
+                        <button type="button" class="track-select">
+                            SELECTED
+                        </button>
+
+                    </article>
+
+
+                    <!-- PISTA 2 -->
+
+                    <article class="track-card" data-track="2">
+
+                        <div class="track-preview">
+                            <img src="./pistas/pista2.svg" alt="Circuito 2">
+                        </div>
+
+                        <h3>Pulse City Circuit</h3>
+
+                        <button type="button" class="track-select">
+                            SELECT
+                        </button>
+
+                    </article>
+
+
+                    <!-- PISTA 3 -->
+
+                    <article class="track-card" data-track="3">
+
+                        <div class="track-preview">
+                            <img src="./pistas/pista3.svg" alt="Circuito 3">
+                        </div>
+
+                        <h3>Apex Street Circuit</h3>
+
+                        <button type="button" class="track-select">
+                            SELECT
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- BOTÓN CONTINUAR -->
+
+            <button type="button" id="btn-continue">
+                CONTINUE
+            </button>
+
+
+            <!-- MODAL DE ESPERA Y ASIGNACIÓN DE JUGADOR -->
+
+            <div id="name-modal" class="name-modal" style="display: none;">
+
+                <div class="name-modal-card">
+
+                    <button type="button" id="btn-close-modal" class="btn-close-modal">
+                        &times;
+                    </button>
+
+                    <h2>YOUR RACE COLOR</h2>
+
+                    <p>Tu lugar en la carrera ya está reservado.</p>
+
+                    <div id="assigned-color" class="assigned-color">
+                        <span id="color-name">ASIGNANDO...</span>
+                    </div>
+
+                    <p id="player-position">PLAYER —</p>
+
+                    <div class="waiting-info">
+                        <h3>WAITING FOR PLAYERS</h3>
+
+                        <p>
+                            <span id="connected-players">1</span>
+                            /
+                            <span id="required-players">2</span>
+                            PLAYERS
+                        </p>
+
+                        <div class="waiting-progress">
+                            <div id="waiting-progress-bar"></div>
+                        </div>
+
+                        <span id="waiting-countdown">01:00</span>
+                    </div>
+
+                    <p id="waiting-message">
+                        Esperando a los demás corredores...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="home-footer">
+
+            <span id="server-connections">CONEXIONES: 0</span>
+            <span>THREE CIRCUITS · ONE CHAMPIONSHIP</span>
+
+        </footer>
+
+    </section>
+
+
+    <!-- =====================================
+         PANTALLA DE CARRERA
+    ====================================== -->
+
+    <section class="game-board" id="game-screen">
+
+
+        <!-- POSICIONES ACTUALES DE LOS JUGADORES -->
+
+        <header class="players-position">
+
+            <div class="players-list">
+
+                <div class="player-row">
+                    <span class="player-status connected"></span>
+                    <div class="player-box" id="position1">
+                        <span class="player-name" id="name-player-1">Jugador rojo</span>
+                        <span class="player-rank" id="rank1">#0</span>
+                    </div>
+                </div>
+
+                <div class="player-row">
+                    <span class="player-status connected"></span>
+                    <div class="player-box" id="position2">
+                        <span class="player-name" id="name-player-2">Jugador amarillo</span>
+                        <span class="player-rank" id="rank2">#0</span>
+                    </div>
+                </div>
+
+                <div class="player-row">
+                    <span class="player-status connected"></span>
+                    <div class="player-box" id="position3">
+                        <span class="player-name" id="name-player-3">Jugador azul</span>
+                        <span class="player-rank" id="rank3">#0</span>
+                    </div>
+                </div>
+
+                <div class="player-row">
+                    <span class="player-status connected"></span>
+                    <div class="player-box" id="position4">
+                        <span class="player-name" id="name-player-4">Jugador verde</span>
+                        <span class="player-rank" id="rank4">#0</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- ÚLTIMAS POSICIONES -->
+            <section class="last-results">
+
+                <h3>Últimas posiciones</h3>
+
+                <ol id="last-results-list">
+
+                    <li id="result-red" class="result-item">
+                        <span class="result-color player-red"></span>
+                        <span>Jugador rojo</span>
+                    </li>
+
+                    <li id="result-yellow" class="result-item">
+                        <span class="result-color player-yellow"></span>
+                        <span>Jugador amarillo</span>
+                    </li>
+
+                    <li id="result-blue" class="result-item">
+                        <span class="result-color player-blue"></span>
+                        <span>Jugador azul</span>
+                    </li>
+
+                    <li id="result-green" class="result-item">
+                        <span class="result-color player-green"></span>
+                        <span>Jugador verde</span>
+                    </li>
+
+                </ol>
+
+            </section>
+
+        </header>
+
+
+        <!-- =====================================
+             PISTA DE CARRERAS
+        ====================================== -->
+
+        <section class="track-container">
+
+            <!-- AUTOS DE LOS JUGADORES -->
+
+            <img
+                src="./autos/autorojo.png"
+                class="race-car"
+                id="car-player-1"
+                alt="Auto rojo del jugador 1"
+            >
+
+            <img
+                src="./autos/autoamarillo.png"
+                class="race-car"
+                id="car-player-2"
+                alt="Auto amarillo del jugador 2"
+            >
+
+            <img
+                src="./autos/autoazul.png"
+                class="race-car"
+                id="car-player-3"
+                alt="Auto azul del jugador 3"
+            >
+
+            <img
+                src="./autos/autoverde.png"
+                class="race-car"
+                id="car-player-4"
+                alt="Auto verde del jugador 4"
+            >
+
+            <!-- CARTEL DEL GANADOR EN TIEMPO REAL -->
+
+            <div id="winner-modal" class="winner-modal" style="display: none;">
+                <div id="winner-card" class="winner-card">
+                    <span class="winner-trophy">🏆</span>
+                    <span id="winner-track-label" class="winner-track-label">CARRERA FINALIZADA</span>
+                    <div id="winner-badge" class="winner-badge">GANADOR</div>
+                    <h2 id="winner-title">¡GANADOR!</h2>
+                    <p id="winner-subtitle">Cruzó la meta en primer lugar.</p>
+                    <button type="button" id="btn-close-winner-modal">
+                        ACEPTAR
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- BOTÓN START -->
+
+        <footer class="home-footer">
+
+            <span>MOTORSPORT CLUB</span>
+
+            <button type="button" id="btn-start">
+                START
+            </button>
+
+            <span>THREE CIRCUITS · ONE CHAMPIONSHIP</span>
+
+        </footer>
+
+    </section>
+
+</main>
+
+<script src="javacode.js"></script>
+
+</body>
+
+</html>

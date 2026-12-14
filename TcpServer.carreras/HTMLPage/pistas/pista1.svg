@@ -1,0 +1,136 @@
+
+<svg
+    class="race-track"
+    viewBox="-20 0 870 500"
+    xmlns="http://www.w3.org/2000/svg"
+    preserveAspectRatio="none">
+
+    <!-- TERRENO -->
+    <rect
+        x="-20"
+        y="0"
+        width="870"
+        height="500"
+        fill="#A9C943"
+    />
+
+    <!-- DECORACIÓN DEL TERRENO -->
+    <g fill="#91B536" opacity="0.7">
+
+        <circle cx="90" cy="80" r="22"/>
+        <circle cx="220" cy="60" r="18"/>
+        <circle cx="680" cy="420" r="25"/>
+        <circle cx="740" cy="60" r="20"/>
+        <circle cx="100" cy="440" r="25"/>
+        <circle cx="400" cy="470" r="18"/>
+
+    </g>
+
+    <!-- BORDE DE LA PISTA -->
+    <path
+        fill="none"
+        stroke="#F5F5F5"
+        stroke-width="125"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="
+            M 350 410
+            L 530 410
+            C 580 410, 610 380, 610 330
+            L 610 300
+            C 610 260, 640 240, 690 240
+            C 735 240, 755 215, 755 175
+            L 755 140
+            C 755 95, 725 70, 680 70
+            L 400 70
+            C 350 70, 325 95, 325 140
+            L 325 165
+            C 325 205, 295 230, 250 230
+            L 150 230
+            C 105 230, 80 260, 80 305
+            L 80 330
+            C 80 375, 110 410, 155 410
+            Z
+        "
+    />
+
+    <!-- ASFALTO -->
+    <path
+        fill="none"
+        stroke="#60646B"
+        stroke-width="112"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="
+            M 350 410
+            L 530 410
+            C 580 410, 610 380, 610 330
+            L 610 300
+            C 610 260, 640 240, 690 240
+            C 735 240, 755 215, 755 175
+            L 755 140
+            C 755 95, 725 70, 680 70
+            L 400 70
+            C 350 70, 325 95, 325 140
+            L 325 165
+            C 325 205, 295 230, 250 230
+            L 150 230
+            C 105 230, 80 260, 80 305
+            L 80 330
+            C 80 375, 110 410, 155 410
+            Z
+        "
+    />
+
+    <!-- LÍNEA CENTRAL -->
+    <path
+        id="track-path"
+        fill="none"
+        stroke="white"
+        stroke-width="3"
+        stroke-dasharray="18 18"
+        stroke-linecap="round"
+        d="
+            M 350 410
+            L 530 410
+            C 580 410, 610 380, 610 330
+            L 610 300
+            C 610 260, 640 240, 690 240
+            C 735 240, 755 215, 755 175
+            L 755 140
+            C 755 95, 725 70, 680 70
+            L 400 70
+            C 350 70, 325 95, 325 140
+            L 325 165
+            C 325 205, 295 230, 250 230
+            L 150 230
+            C 105 230, 80 260, 80 305
+            L 80 330
+            C 80 375, 110 410, 155 410
+            Z
+        "
+    />
+
+    <!-- LÍNEA DE LLEGADA -->
+    <defs>
+        <pattern
+            id="finish-pattern"
+            width="16"
+            height="16"
+            patternUnits="userSpaceOnUse">
+
+            <rect width="16" height="16" fill="white"/>
+            <rect width="8" height="8" fill="#222"/>
+            <rect x="8" y="8" width="8" height="8" fill="#222"/>
+
+        </pattern>
+    </defs>
+
+    <rect
+        x="342" y="350"
+        width="16"
+        height="112"
+        fill="url(#finish-pattern)"
+    />
+
+</svg>

@@ -1,0 +1,804 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #222325;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TABLERO PRINCIPAL */
+
+.game-container {
+    width: 100%;
+    max-width: 1200px;
+    height: calc(100svh - 24px);
+    margin: auto;
+}
+
+.game-board {
+    width: 100%;
+    height: 100%;
+    padding: 16px;
+    background-color: #e8e8e8;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* POSICIONES DE LOS JUGADORES */
+
+.players-position {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+.player-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 8px;
+    color: white;
+    min-height: 65px;
+}
+
+.player-number {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.player-name {
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+
+/* COLORES DE LOS JUGADORES */
+
+.player-red {
+    background-color: #e23a26;
+}
+
+.player-yellow {
+    background-color: #d6a62b;
+    color: #222;
+}
+
+.player-blue {
+    background-color: #00a7b5;
+}
+
+.player-green {
+    background-color: #91b536
+    ;
+}
+
+
+/* CONTENEDOR DE LA PISTA */
+
+.track-container {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #91B536;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* SVG PISTA */
+
+.race-track {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.track-border {
+    fill: none;
+    stroke: #f5f5f5;
+    stroke-width: 125;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.track-asphalt {
+    fill: none;
+    stroke: #60646b;
+    stroke-width: 112;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.track-center {
+    fill: none;
+    stroke: white;
+    stroke-width: 3;
+    stroke-dasharray: 18 18;
+    stroke-linecap: round;
+}
+
+
+/* AUTOS */
+
+.race-car {
+    position: absolute;
+    display: block;
+    width: 7%;
+    height: auto;
+    object-fit: contain;
+    z-index: 2;
+    transform: translate(-50%, -50%) rotate(180deg);
+    pointer-events: none;
+}
+
+/* Posiciones iniciales */
+
+#car-player-1 {
+    left: 38%;
+    top: 78%;
+}
+
+#car-player-2 {
+    left: 46%;
+    top: 78%;
+}
+
+#car-player-3 {
+    left: 38%;
+    top: 87%;
+}
+
+#car-player-4 {
+    left: 46%;
+    top: 87%;
+}
+
+
+/* PANTALLA PRINCIPAL */
+
+.home-screen {
+    width: 100%;
+    max-width: 1100px;
+    min-height: calc(100svh - 40px);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.home-header {
+    text-align: center;
+    color: #F3F2EE;
+}
+.home-header .eyebrow {
+    color: #F4B26A;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+.home-header h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    margin: 8px 0;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+.home-header p {
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+
+/* PANEL CENTRAL */
+
+.home-panel {
+    background-color: #f3f2ee;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.selection-section {
+    margin-bottom: 28px;
+}
+
+.selection-section h2 {
+    color: #222325;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 0 0 16px;
+}
+
+
+/* SELECTOR DE JUGADORES */
+
+.player-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.player-option {
+    background-color: #b8b5b0;
+    color: #F3F2EE;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: 0.2s;
+}
+
+.player-option strong {
+    font-size: 28px;
+}
+
+.player-option span {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.player-option:hover {
+    background-color: #00A7B5;
+}
+
+.player-option.active {
+    background-color: #00A7B5;
+    border-color: #01becf;
+}
+
+
+/* TARJETAS DE PISTAS */
+
+.track-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.track-card {
+    background-color: #b8b5b0;
+    color: #F3F2EE;
+    border: 2px solid transparent;
+    border-radius: 9px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.track-card:hover {
+    background-color: #00A7B5;
+}
+
+.track-card.selected {
+    border-color: #01becf;
+    background-color: #01becf;
+}
+
+.track-preview {
+    width: 100%;
+    aspect-ratio: 1.4 / 1;
+    background-color: #91B536;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #585652;
+    font-size: 28px;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+}
+
+.track-preview span {
+    position: relative;
+    z-index: 1;
+}
+
+.track-card h3 {
+    color: #f3f2ee;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.track-select {
+    width: 100%;
+    padding: 9px 5px;
+    background-color: rgb(0, 0, 0, 0.2);
+    color: #F3F2EE;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.track-select:hover {
+    background-color: #00A7B5;
+}
+
+.track-card.selected .track-select {
+    background-color:rgb(0, 0, 0, 0.3);
+}
+/* PREVISUALIZACIÓN DE PISTAS */
+
+.track-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* BOTÓN CONTINUAR */
+
+#btn-continue {
+    display: block;
+    width: 30%;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: #E23A26;
+    color: #F3F2EE;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#btn-continue:hover {
+    background-color: #BD2D1E;
+}
+
+/* PIE DE PÁGINA */
+
+.home-footer {
+    display: flex;
+    justify-content: space-between;
+    color: #F3F2EE;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/*pantalla de carrera oculta */
+.game-board {
+    display: none;
+}
+
+/* ==========================================
+   MODAL DE REGISTRO DEL JUGADOR
+========================================== */
+
+.name-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* TARJETA DEL MODAL */
+
+.name-modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+
+    padding: 35px;
+    border-radius: 12px;
+
+    background-color: #F3F2EE;
+    color: #222325;
+
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* TÍTULO */
+
+.name-modal-card h2 {
+    margin: 0 0 12px;
+
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+/* DESCRIPCIÓN */
+
+.name-modal-card p {
+    margin-bottom: 24px;
+
+    font-size: 14px;
+    color: #60646b;
+}
+
+/* CAMPO DE NOMBRE */
+
+#player-name {
+    width: 100%;
+    padding: 13px;
+
+    border: 2px solid #b8b5b0;
+    border-radius: 6px;
+
+    background-color: white;
+    color: #222325;
+
+    font-size: 15px;
+    outline: none;
+}
+
+#player-name:focus {
+    border-color: #00A7B5;
+}
+
+/* BOTÓN INICIAR */
+
+#btn-register {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+
+    background-color: #E23A26;
+    color: #F3F2EE;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#btn-register:hover {
+    background-color: #BD2D1E;
+}
+
+/* BOTÓN CERRAR */
+
+.btn-close-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    border: none;
+    background: none;
+
+    color: #60646b;
+    font-size: 26px;
+
+    cursor: pointer;
+}
+
+
+
+/* --PANTALLA DE CARRERA-- */
+
+body {
+    background-color: #222325;
+    padding: 10px;
+    overflow: hidden;
+    overflow-y: auto;
+    align-items: flex-start;
+}
+
+#game-screen {
+    width: 100%;
+    max-width: 1400px;
+    height: calc(100svh - 20px);
+    padding: 12px;
+    background-color: #F3F2EE;
+    border-radius: 12px;
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* JUGADORES Y ESTADO DE CONEXIÓN*/
+
+.players-position {
+    display: grid;
+    grid-template-columns: 180px 190px;
+    justify-content: space-between;
+    align-items: start;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.players-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 180px;
+    margin: 0;
+    padding: 0;
+}
+
+.player-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    height: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Casillas de los jugadores */
+
+.player-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 155px;
+    height: 23px;
+    min-height: 23px;
+    margin: 0;
+    padding: 2px 9px;
+    border-radius: 12px;
+    color: #F3F2EE;
+}
+
+#position1 {
+    background-color: #e23a26;
+}
+
+#position2 {
+    background-color: #D6A62B;
+    color: #222325;
+}
+
+#position3 {
+    background-color: #00A7B5;
+}
+
+#position4 {
+    background-color: #91b536;
+}
+
+/* Indicador de conexión a la izquierda */
+
+.player-status {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 2px solid #F3F2EE;
+}
+
+.player-status.connected {
+    background-color: #25865D;
+}
+
+.player-status.disconnected {
+    background-color: #E23A26;
+}
+
+.player-name {
+    font-size: 12px;
+    margin: 0;
+    font-weight: bold;
+}
+
+
+/* ÚLTIMAS POSICIONES */
+
+.last-results {
+    width: 200px;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: #E1D5C5;
+    color: #262424;
+    flex-shrink: 0;
+}
+
+.last-results h3 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #262424;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#last-results-list {
+    margin: 0;
+    padding-left: 20px;
+    display: block;
+}
+
+.result-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #262424;
+}
+
+.result-color {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* CIRCUITO */
+
+.track-container {
+    width: 100%;
+    flex: 0 0 500px;
+    min-height: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #91B536;
+}
+
+.race-track {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* BOTÓN START */
+
+.game-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 48px;
+    min-height: 48px;
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+#btn-start {
+    width: 150px;
+    padding: 9px 20px;
+    background-color: #E23A26;
+    color: #F3F2EE;
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn-start:hover {
+    background-color: #BD2D1E;
+}
+
+#btn-start:active {
+    transform: scale(0.97);
+}
+
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 12px;
+    }
+
+    /* --- PANTALLA DE INICIO --- */
+    .home-screen {
+        min-height: calc(100svh - 24px);
+        gap: 15px;
+    }
+
+    .home-panel {
+        padding: 18px;
+    }
+
+    .track-options {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .track-preview {
+        aspect-ratio: 1.5 / 1;
+    }
+
+    .player-options {
+        gap: 8px;
+    }
+
+    .player-option {
+        padding: 10px 4px;
+    }
+
+    .home-footer {
+        font-size: 8px;
+        gap: 10px;
+    }
+
+    /* --- PANTALLA DE JUEGO --- */
+    #game-screen {
+        padding: 8px 12px;
+    }
+
+    .players-position {
+        grid-template-columns: 1fr 140px;
+        gap: 6px;
+    }
+
+    .player-box {
+        min-height: 30px;
+        padding: 4px 8px;
+    }
+
+    .player-number {
+        font-size: 20px;
+    }
+
+    .player-name {
+        font-size: 11px;
+    }
+
+    .last-results {
+        width: 140px;
+        padding: 7px;
+    }
+
+    .last-results h3 {
+        font-size: 11px;
+    }
+
+    .result-item {
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .game-actions {
+        height: 42px;
+        min-height: 42px;
+        gap: 8px;
+    }
+
+    #btn-start {
+        width: 125px;
+        padding: 7px;
+        font-size: 15px;
+    }
+}

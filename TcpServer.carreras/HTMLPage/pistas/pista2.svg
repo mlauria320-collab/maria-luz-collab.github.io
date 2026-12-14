@@ -1,0 +1,96 @@
+
+<svg 
+     class="race-track"
+     viewBox="-50 0 840 740"
+     xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="none">
+
+    <!-- FONDO -->
+    <rect x="-50" y="0" width="840" height="740" fill="#A9C943"/>
+
+    <!-- DETALLES DEL CÉSPED -->
+    <g fill="#91B536" opacity="0.7">
+        <ellipse cx="110" cy="45" rx="28" ry="13"/>
+        <ellipse cx="300" cy="125" rx="25" ry="12"/>
+        <ellipse cx="670" cy="240" rx="28" ry="13"/>
+        <ellipse cx="320" cy="715" rx="25" ry="12"/>
+        <ellipse cx="480" cy="715" rx="28" ry="12"/>
+    </g>
+
+    <!-- TRAZADO DEL CIRCUITO -->
+    <defs>
+       
+
+
+        <path id="track-path" d="
+          M 120 650
+          L 590 650
+
+          C 655 650 690 620 690 565
+          C 690 510 660 475 615 450
+          C 575 428 545 410 545 375
+          C 545 340 575 310 595 275
+          C 620 230 620 190 595 150
+          C 570 110 525 90 480 92
+          C 430 94 390 120 370 165
+
+          C 350 205 340 255 320 300
+          C 310 325 295 345 275 365
+          C 255 385 235 375 210 355
+          C 185 335 160 310 140 300
+
+          C 110 285 75 292 50 320
+          C 25 348 25 385 38 420
+
+          L 120 650
+          Z
+        "/>
+
+
+
+
+
+     <!-- PATRÓN DE META -->
+     <pattern id="meta"
+                 width="12"
+                 height="12"
+                 patternUnits="userSpaceOnUse">
+            <rect width="6" height="6" fill="#FFFFFF"/>
+            <rect x="6" y="6" width="6" height="6" fill="#FFFFFF"/>
+            <rect x="6" width="6" height="6" fill="#222222"/>
+            <rect y="6" width="6" height="6" fill="#222222"/>
+        </pattern>
+    </defs>
+
+    <!-- BORDE BLANCO -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#F5F5F5"
+         stroke-width="130"
+         stroke-linecap="round"
+         stroke-linejoin="round"/>
+
+    <!-- ASFALTO -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#60646B"
+         stroke-width="120"
+         stroke-linecap="round"
+         stroke-linejoin="round"/>
+
+    <!-- LÍNEA CENTRAL -->
+    <use href="#track-path"
+         fill="none"
+         stroke="#F5F5F5"
+         stroke-width="3"
+         stroke-dasharray="14 12"
+         stroke-linecap="round"/>
+
+    <!-- LÍNEA DE META -->
+    <rect x="457"
+          y="594"
+          width="14"
+          height="120"
+          fill="url(#meta)"/>
+
+</svg>
