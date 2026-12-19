@@ -450,3 +450,20 @@ footer {
 .project-link:hover {
   color: var(--accent);
 }
+
+
+.cv-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #a58d70;
+  color: #fffefa;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.cv-button:hover {
+  background-color: #806b52;
+}
+
